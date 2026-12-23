@@ -1,7 +1,7 @@
 # Elevate Labs Internship – Task 2
 ## Data Visualization and Storytelling using Power BI
 
-### Project Overview
+### Task-2 Overview
 This project focuses on analyzing sales data and creating an interactive Power BI dashboard to communicate meaningful business insights.
 
 ### Objective
